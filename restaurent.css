@@ -1,0 +1,85 @@
+
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #fff8f0;
+}
+
+/* Header */
+header {
+    background-color: brown;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Home Section */
+#home {
+    background-color: lightyellow;
+    text-align: center;
+    padding: 60px;
+}
+
+#home h2 {
+    color: brown;
+    font-size: 35px;
+}
+
+button {
+    background-color: brown;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+/* Menu Section */
+#menu {
+    text-align: center;
+    padding: 30px;
+}
+
+.food-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.food {
+    background-color: white;
+    padding: 15px;
+    width: 200px;
+    border: 1px solid gray;
+}
+
+.food img {
+    width: 200px;
+    height: 150px;
+}
+
+/* About Section */
+#about {
+    background-color: lightyellow;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Contact Section */
+#contact {
+    text-align: center;
+    padding: 30px;
+}
+
+/* Footer */
+footer {
+    background-color: brown;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
